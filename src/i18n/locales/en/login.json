@@ -1,0 +1,55 @@
+{
+  "common": {
+    "forgotPassword": "Forgot your password? ",
+    "signUp": "Sign up",
+    "signIn": "Sign in",
+    "noAccount": "Don't have an account? ",
+    "hasAccount": "Already have the account? ",
+    "login": "Login",
+    "reset": "Reset",
+    "submit": "Submit"
+  },
+  "form": {
+    "email": {
+      "label": "Email",
+      "placeholder": "Enter your email"
+    },
+    "login": {
+      "label": "Login",
+      "placeholder": "Enter your email"
+    },
+    "firstName": {
+      "label": "First name",
+      "placeholder": "Enter your first name"
+    },
+    "lastName": {
+      "label": "Last name",
+      "placeholder": "Enter your last name"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Enter your password"
+    },
+    "newPassword": {
+      "placeholder": "Enter new password"
+    },
+    "confirmPassword": {
+      "placeholder": "Confirm your password"
+    }
+  },
+  "signIn": {
+    "title": "Login to your account",
+    "description": "Enter your email below to login to your account"
+  },
+  "signUp": {
+    "title": "Create new account",
+    "description": "Enter your credentials below to create new account",
+    "success": "Account is successfully created",
+    "return": "Return to sign in"
+  },
+  "resetPassword": {
+    "title": "Reset password to your account",
+    "description": "Enter your email below to reset password to your account",
+    "success": "Email with password recovery link was send to your email"
+  }
+}

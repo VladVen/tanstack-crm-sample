@@ -1,0 +1,22 @@
+{
+  "shortPassword": "Password must be at least {{length}} characters long",
+  "tooLong": "{{field}} must be less than 256 characters",
+  "passwordNotMatch": "Passwords don't match",
+  "passwordMatch": "New password can't match old",
+  "passwordScheme": "Password must contain at least one uppercase letter, one lowercase letter, one number, and one special character",
+  "subscriptionPasswordScheme": "Password must be at least 4 characters long and contain only English letters, numbers, or symbols.",
+  "email": "Enter valid email",
+  "minLength": "{{field}} length must be at least {{minLength}} characters",
+  "mustBePositive": "{{field}} must be a positive number",
+  "currency": "Please select a valid currency",
+  "required": "{{field}} is required",
+  "maxItems": "{{field}} must be less than {{maxItems}} items",
+  "maxValue": "{{field}} must be at most {{max}}",
+  "maxDecimalPlaces": "{{field}} must have at most {{maxDecimalPlaces}} decimal places",
+  "terms": "You have to agree with terms to complete registration",
+  "onlyLetters": "Only letters allowed",
+  "invalidInput": "Invalid input",
+  "onlyInt": "{{field}} has to be integer",
+  "login": "Login can include only lowercase letters, numbers, dots, hyphens, and underscores",
+  "invalidRecipient": "Please enter a valid email address or an 8-digit profile ID"
+}

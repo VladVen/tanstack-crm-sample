@@ -1,0 +1,9 @@
+{
+  "menu": {
+    "clients": "Clients",
+    "hierarchy": "Hierarchy"
+  },
+  "user": {
+    "logout": "Log out"
+  }
+} 
